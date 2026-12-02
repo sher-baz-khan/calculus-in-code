@@ -40,8 +40,13 @@ jupyter notebook Lab01_Riemann_Sums_and_FTC.ipynb
 | 9 | Taylor polynomials and error bounds |
 | 10 | Parametric and polar curves |
 
-**Starter Pack (Labs 1-3) with full solution notebooks and a Getting Started guide: [$9 on Payhip](https://payhip.com/b/A4Ers).**
-Labs 4-10 are in preparation.
+**Get the labs** (each includes student notebooks with self-checks, full solution notebooks and a Getting Started guide):
+
+- **Starter Pack** (Labs 1-3): [$9 on Payhip](https://payhip.com/b/A4Ers)
+- **Pack 2** (Labs 4-6): [$9 on Payhip](https://payhip.com/b/RhTkM)
+- **Labs 1-6 Complete** (both packs, save $3): [$15 on Payhip](https://payhip.com/b/IxgOr)
+
+Labs 7-10 are in preparation.
 
 ## License
 
