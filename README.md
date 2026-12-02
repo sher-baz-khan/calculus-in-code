@@ -17,6 +17,7 @@ Jupyter notebooks that teach Calculus II by computing, plotting and verifying ev
 ## How to run it
 
 **Option 1, no installation:** click the **Open in Colab** badge above, then *Runtime > Run all*.
+Colab will warn that the notebook "was not authored by Google"; this appears for every shared notebook, so click **Run anyway**.
 
 **Option 2, on your computer:**
 ```bash
@@ -39,10 +40,11 @@ jupyter notebook Lab01_Riemann_Sums_and_FTC.ipynb
 | 9 | Taylor polynomials and error bounds |
 | 10 | Parametric and polar curves |
 
-Full set with solution notebooks and cheat sheets: **store link coming soon**.
+**Starter Pack (Labs 1-3) with full solution notebooks and a Getting Started guide: [$9 on Payhip](https://payhip.com/b/A4Ers).**
+Labs 4-10 are in preparation.
 
 ## License
 
-(c) 2026 Sher Baz Khan. This lab is licensed under
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): free to use, share and
-adapt for non-commercial purposes, with attribution and under the same license.
+(c) 2026 Sher Baz Khan. Text and figures licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Python code licensed under the
+MIT License. Commercial rights reserved by the author.
